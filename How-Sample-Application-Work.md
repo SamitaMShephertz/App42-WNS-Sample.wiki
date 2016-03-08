@@ -1,5 +1,5 @@
 * [Steps to display Secondary Tile notification through Sample](#steps-to-display-secondary-tile-notification-through-sample)
-* [Steps to display Secondary Tile notification through AppHQ Management Console](#steps-to-display-secondary-tile-notification-apphq-management-console)
+* [Steps to display Secondary Tile notification through AppHQ Management Console](#steps-to-display-secondary-tile-notification-through-apphq-management-console)
 
 # Steps to display Secondary Tile notification through Sample
 
